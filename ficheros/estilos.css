@@ -1,0 +1,166 @@
+/*************************** MONITOR  GRANDE ***********************************/
+/*************************** MONITOR  GRANDE ***********************************/
+/*************************** MONITOR  GRANDE ***********************************/
+/*************************** MONITOR  GRANDE ***********************************/
+
+
+														/* aquí ponemos la hoja de estilos principal */
+	/* sea cual sea el tamaño de pantalla del dispositivo con el que lea la página -> se cargará esta sección de estilos */
+						/* después cargará las demás secciones en función del tamaño del dispositivo */
+
+  															/* OJO: aquí no se ponen corchetes */
+
+
+
+
+
+		/*LAS COSAS AÑADIDAS POR MI QUE NO HAYAMOS DADO EN CLASE LAS PONDRÉ EN UN COMENTARIO CON EL LINK O 
+		EXPLICACION DE DONDE LAS HE SACADO*/
+*
+{
+	box-sizing:border-box;
+}
+
+@font-face
+{
+    font-family: 'Airbnb Cereal Custom';
+    src: url('webfonts/AirbnbCereal_W_Md.otf') format('opentype'); /*pongo opentype porque la fuente está en formato otf*/
+    font-weight: normal;
+    font-style: normal;
+} /*Esto no lo hemos dado en clase pero he averiguado como se hace aqui: https://diegoamorin.com/agregar-fuentes-en-css-font-face/ */
+
+body
+{
+	margin: 0;
+    font-family: Airbnb Cereal Custom;
+}
+
+#general
+{
+	display: flex;
+	flex-direction:column;
+	
+	flex-grow:1;
+	padding:15px 25px 50px 25px;
+	margin-top: 98px;
+	gap:15px;
+}
+
+.galeria
+{
+	display: flex;
+	gap: 15px;
+
+}
+
+.titulo_superior, .titulo_superior_1
+{
+	
+	font-weight: bold;
+	font-size: 24px;
+	margin-top: 0;
+	margin-bottom: 0;
+	cursor: pointer;
+}
+
+.alojamiento, .alojamiento_hidden2, .alojamiento_hidden1
+{
+	display: flex;
+	
+	flex-direction: column;
+	min-width: 200px;
+	flex-basis: 24%;
+	flex-grow: 1;
+	flex-shrink: 1;
+	cursor: pointer;
+}
+
+.imagen_alojamiento
+{
+	
+	height: auto;
+	width: 100%;
+	border-radius: 12px;
+}
+
+.titulo, .ap1, .precio
+{
+	margin-top: 0;
+	margin-right: auto;
+	margin-bottom: 0;
+	padding: 0;
+}
+
+.titulo
+{
+	margin-top: 10px;
+}
+
+.ap1, .precio
+{
+	color: grey;
+}
+
+/**************************** TAMAÑO TABLET ************************************/
+/**************************** TAMAÑO TABLET ************************************/
+/**************************** TAMAÑO TABLET ************************************/
+/**************************** TAMAÑO TABLET ************************************/
+
+/* aquí se ponen corchetes */
+@media (max-width: 1000px)
+{
+	.titulo_superior
+	{
+		margin-top: 30px;
+	}
+
+	.alojamiento_hidden1
+	{
+		display: none;
+	}
+
+	.titulo_superior, .titulo_superior_1
+	{
+		font-size: 20px;
+	}
+
+	.titulo, .ap1, .precio
+	{
+		font-size: 14px;
+	}
+}
+
+/**************************** TAMAÑO MÓVIL ************************************/
+/**************************** TAMAÑO MÓVIL ************************************/
+/**************************** TAMAÑO MÓVIL ************************************/
+/**************************** TAMAÑO MÓVIL ************************************/
+
+/* aquí se ponen corchetes */
+@media (max-width: 750px)
+{
+
+	.titulo_superior
+	{
+		margin-top: 30px;
+	}
+
+	.alojamiento_hidden1
+	{
+		display: none;
+	}
+
+	.alojamiento_hidden2
+	{
+		display: none;
+	}
+
+	.titulo_superior, .titulo_superior_1
+	{
+		font-size: 20px;
+	}
+
+	.titulo, .ap1, .precio
+	{
+		font-size: 14px;
+	}
+}
